@@ -2,7 +2,7 @@ const express =  require('express');
 const app = express();
 
 app.use(express.static('public'));
-// app.use(workingHours);
+app.use(workingHours);
 // using ejs engine
 app.set("view engine", "ejs");
 
